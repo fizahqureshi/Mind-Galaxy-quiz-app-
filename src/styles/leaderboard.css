@@ -1,0 +1,127 @@
+ .leaderboard-page {
+  min-height: 100vh;
+  background: radial-gradient(circle at top, #0b132b, #1c2541);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 40px;
+  color: #fff;
+}
+
+.glass {
+  background: rgba(255, 255, 255, 0.08);
+  backdrop-filter: blur(10px);
+  border-radius: 20px;
+  box-shadow: 0 8px 30px rgba(0, 0, 0, 0.3);
+}
+
+.leaderboard-card {
+  width: 90%;
+  max-width: 900px;
+  padding: 30px;
+  text-align: center;
+}
+
+.trophy-icon {
+  font-size: 55px;
+  color: #ffd700;
+  margin-bottom: 5px;
+}
+
+.leaderboard-header h1 {
+  font-size: 2.5rem;
+  margin: 5px 0 5px;
+}
+
+.leaderboard-subtitle {
+  color: #aaa;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 8px;
+}
+
+.subtitle-icon {
+  color: #facc15;
+}
+
+.leaderboard-table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-bottom: 25px;
+}
+
+.leaderboard-table th,
+.leaderboard-table td {
+  padding: 12px;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.2);
+  text-align: center;
+}
+
+.leaderboard-table th {
+  background: rgba(255, 255, 255, 0.15);
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  font-size: 0.9rem;
+}
+
+.first-place {
+  background: rgba(255, 215, 0, 0.2);
+}
+
+.second-place {
+  background: rgba(192, 192, 192, 0.2);
+}
+
+.third-place {
+  background: rgba(205, 127, 50, 0.2);
+}
+
+.star-icon {
+  color: #ffd700;
+  margin-left: 5px;
+}
+
+.no-data {
+  color: #ccc;
+  font-size: 1.1rem;
+  margin-top: 20px;
+}
+
+.no-data-icon {
+  color: #999;
+  margin-right: 6px;
+}
+
+.leaderboard-actions {
+  display: flex;
+  justify-content: center;
+  gap: 15px;
+  flex-wrap: wrap;
+}
+
+.btn {
+  background: #1c2541;
+  color: #fff;
+  border: none;
+  padding: 12px 20px;
+  border-radius: 10px;
+  cursor: pointer;
+  font-size: 1rem;
+  transition: background 0.3s;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.btn:hover {
+  background: #3a506b;
+}
+
+.btn.danger {
+  background: #ff4d4d;
+}
+
+.btn.danger:hover {
+  background: #ff1a1a;
+}
